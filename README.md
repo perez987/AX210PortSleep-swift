@@ -1,8 +1,7 @@
 # AX210PortSleep
 
 > The app hasn't been tested yet with real sleep cycles. The method it uses has been
-> tested on a single computer so far (Z390, AX210, macOS 26.7.5), with the scripts
-> version. Use at your own risk.
+> tested on a single computer so far (Z390, AX210, macOS 26.7.5). Use at your own risk.
 
 Menu bar app in SwiftUI that stops a hackintosh with an Intel AX210 from waking up
 right after going to sleep, without the GPRW patch, so that waking with a USB
@@ -14,8 +13,7 @@ it was on before.
 until you shut the computer down and unplug it from power for several seconds. If
 Bluetooth can't be turned off, the program doesn't cut anything.
 
-Based on BTPortSleep, by *jzrodriguez98*:
-https://github.com/laguillo/IntelBTUnified/issues/5
+Based on [BTPortSleep](https://github.com/laguillo/IntelBTUnified/issues/5), by *jzrodriguez98*.
 
 There is also a version without interface, a background service installed from
 Terminal:
@@ -25,15 +23,17 @@ Terminal:
 ## Requirements
 
 - macOS 15 or later, and Xcode 26 to build the app
-- Bluetooth must be connected through a USB hub that `uhubctl` can control.
+- Bluetooth must be connected through a USB hub that `uhubctl` can control
 - MacPorts and uhubctl: `sudo port install uhubctl` (on macOS 26, libusb 1.0.30 or later)
 - No GPRW patch in OpenCore
 - Bluetooth must already work
 - Kexts, NVRAM and boot-args: see [EFI-for-Bluetooth.md](EFI-for-Bluetooth.md).
 
+**Note**: Why install uhubctl using MacPorts instead of Homebrew? Homebrew has stopped providing support for Intel-based Macs; while it can still be used, installation requires compiling the source code from scratch, which is a slow process.
+
 ## 1. Find the hub
 
-    sudo /opt/local/sbin/uhubctl -f
+`sudo /opt/local/sbin/uhubctl -f`
 
 Look for the hub that has `[8087:0032]` on one of its ports and note its number,
 for example `20-11`. It will be different on each computer. If your Bluetooth
@@ -47,12 +47,12 @@ connected to it, least of all your keyboard or mouse.
 **Turn Bluetooth off first** in Control Center and wait 5 seconds.
 Replace `20-11` with your number:
 
-    sudo /opt/local/sbin/uhubctl -e -f -l 20-11 -a off
+`sudo /opt/local/sbin/uhubctl -e -f -l 20-11 -a off`
 
 Put the Mac to sleep, wait two minutes and wake it with the USB keyboard or mouse.
 Then:
 
-    sudo /opt/local/sbin/uhubctl -e -f -l 20-11 -a on
+`sudo /opt/local/sbin/uhubctl -e -f -l 20-11 -a on`
 
 Wait 5 seconds, turn Bluetooth on and check that your devices connect.
 
@@ -102,5 +102,5 @@ Turn off *Open at login*, quit the app from its menu and delete it.
 
 ## License
 
-- GPL-3.0, see [LICENSE](LICENSE). Based on `BTPortSleep`, by *jzrodriguez98*.
-- `uhubctl` is a separate tool, under its own license: [LICENSE-uhubctl](LICENSE-uhubctl.txt).
+- GPL-3.0, see [LICENSE](LICENSE). Based on `BTPortSleep`, by *jzrodriguez98*
+- `uhubctl` is a separate tool, under its own license: [LICENSE-uhubctl](LICENSE-uhubctl.txt)
