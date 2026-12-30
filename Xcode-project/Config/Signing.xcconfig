@@ -1,0 +1,12 @@
+// By default the app is signed ad hoc, so that anyone can build it. macOS may then
+// ask for the Bluetooth permission again after each build.
+// To sign with your own certificate, create Config/Signing.local.xcconfig (git ignores it):
+//
+//   CODE_SIGN_STYLE = Automatic
+//   CODE_SIGN_IDENTITY = Apple Development
+//   DEVELOPMENT_TEAM = <your team ID>
+
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+
+#include? "Signing.local.xcconfig"

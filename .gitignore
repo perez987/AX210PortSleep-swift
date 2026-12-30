@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+._*
+
+# Build output (install.sh builds in ~/Applications)
+/ax210portsleep
+*.app/
+*.dSYM/
+*.o
+
+# Release archives: attach them to a GitHub release instead
+*.zip
+
+# Logs and crash reports
+*.log
+*.ips
+
+# OpenCore configuration: may contain serial numbers
+config*.plist
+/EFI/
+
+# Editors
+*.xcuserstate
+xcuserdata/
+*.swp
+*~
+
+# Xcode
+/build/
+DerivedData/
+Signing.local.xcconfig

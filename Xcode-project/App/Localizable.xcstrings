@@ -1,0 +1,396 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Activity" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actividad"
+          }
+        }
+      }
+    },
+    "All ports of hub %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los puertos del hub %@"
+          }
+        }
+      }
+    },
+    "Allow it in System Settings > General > Login Items." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permítelo en Ajustes del Sistema > General > Ítems de inicio."
+          }
+        }
+      }
+    },
+    "Another service is installed" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hay otro servicio instalado"
+          }
+        }
+      }
+    },
+    "Another service that cuts the port is installed. Remove it before using this app, for example with “sh uninstall.sh”." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hay instalado otro servicio que corta el puerto. Elimínalo antes de usar esta app, por ejemplo con «sh uninstall.sh»."
+          }
+        }
+      }
+    },
+    "Automation is off" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatización desactivada"
+          }
+        }
+      }
+    },
+    "AX210PortSleep" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AX210PortSleep"
+          }
+        }
+      }
+    },
+    "Bluetooth" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth"
+          }
+        }
+      }
+    },
+    "Bluetooth device" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dispositivo Bluetooth"
+          }
+        }
+      }
+    },
+    "Bluetooth permission is missing" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falta el permiso de Bluetooth"
+          }
+        }
+      }
+    },
+    "Choose a USB port" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige un puerto USB"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ninguno"
+          }
+        }
+      }
+    },
+    "Only port %lld" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sólo el puerto %lld"
+          }
+        }
+      }
+    },
+    "Open at login" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir al iniciar sesión"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir Ajustes del Sistema"
+          }
+        }
+      }
+    },
+    "Quit AX210PortSleep" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salir de AX210PortSleep"
+          }
+        }
+      }
+    },
+    "Ready for sleep" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listo para el reposo"
+          }
+        }
+      }
+    },
+    "Refresh" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizar"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajustes"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajustes…"
+          }
+        }
+      }
+    },
+    "Show Log in Finder" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar el registro en el Finder"
+          }
+        }
+      }
+    },
+    "Takes a few seconds and doesn't touch the USB port. Keep a USB keyboard or mouse at hand." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarda unos segundos y no toca el puerto USB. Ten a mano un teclado o ratón USB."
+          }
+        }
+      }
+    },
+    "Test" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probar"
+          }
+        }
+      }
+    },
+    "Test failed. See Activity." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La prueba ha fallado. Consulta Actividad."
+          }
+        }
+      }
+    },
+    "Test passed" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prueba superada"
+          }
+        }
+      }
+    },
+    "The app must be open to act before sleep." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La app debe estar abierta para actuar antes del reposo."
+          }
+        }
+      }
+    },
+    "The device isn't on this port now. Nothing will be turned off until it is, or until you choose another." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El dispositivo no está ahora en este puerto. No se apagará nada hasta que lo esté o elijas otro."
+          }
+        }
+      }
+    },
+    "These devices will lose power too. Don't leave a keyboard, mouse or disk here." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estos dispositivos también se quedarán sin alimentación. No dejes aquí un teclado, un ratón ni un disco."
+          }
+        }
+      }
+    },
+    "This doesn't look like a Bluetooth device. It will lose power on sleep." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No parece un dispositivo Bluetooth. Se quedará sin alimentación en reposo."
+          }
+        }
+      }
+    },
+    "This hub switches all its ports together, so turning off a single port may have no effect." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este hub conmuta todos sus puertos a la vez, así que apagar uno solo puede no tener efecto."
+          }
+        }
+      }
+    },
+    "Turn Bluetooth off and on" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apagar y encender el Bluetooth"
+          }
+        }
+      }
+    },
+    "Turn Bluetooth on first" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enciende antes el Bluetooth"
+          }
+        }
+      }
+    },
+    "Turn off" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apagar"
+          }
+        }
+      }
+    },
+    "Turn off before sleep" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apagar antes del reposo"
+          }
+        }
+      }
+    },
+    "Turns off Bluetooth and then the USB port. After wake, turns them back on in reverse order." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apaga el Bluetooth y después el puerto USB. Al despertar, los enciende en orden inverso."
+          }
+        }
+      }
+    },
+    "uhubctl is missing" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falta uhubctl"
+          }
+        }
+      }
+    },
+    "uhubctl is missing. Install it with MacPorts or Homebrew." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falta uhubctl. Instálalo con MacPorts o Homebrew."
+          }
+        }
+      }
+    },
+    "USB port" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puerto USB"
+          }
+        }
+      }
+    },
+    "Without the Bluetooth permission, nothing will be turned off." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin el permiso de Bluetooth no se apagará nada."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

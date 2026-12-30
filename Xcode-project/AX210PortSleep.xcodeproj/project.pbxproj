@@ -1,0 +1,321 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		A21000000000000000000008 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		A2100000000000000000000C /* AX210PortSleep.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AX210PortSleep.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2100000000000000000000D /* AX210PortSleepTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AX210PortSleepTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A21000000000000000000005 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		A21000000000000000000006 /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A21000000000000000000007 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A21000000000000000000015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2100000000000000000001F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A21000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A21000000000000000000005 /* App */,
+				A21000000000000000000006 /* Core */,
+				A21000000000000000000007 /* Tests */,
+				A21000000000000000000004 /* Config */,
+				A21000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A21000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2100000000000000000000C /* AX210PortSleep.app */,
+				A2100000000000000000000D /* AX210PortSleepTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A21000000000000000000004 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A21000000000000000000008 /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A2100000000000000000000A /* AX210PortSleep */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A21000000000000000000033 /* Build configuration list for PBXNativeTarget "AX210PortSleep" */;
+			buildPhases = (
+				A21000000000000000000014 /* Sources */,
+				A21000000000000000000015 /* Frameworks */,
+				A21000000000000000000016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A21000000000000000000005 /* App */,
+				A21000000000000000000006 /* Core */,
+			);
+			name = AX210PortSleep;
+			productName = AX210PortSleep;
+			productReference = A2100000000000000000000C /* AX210PortSleep.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A2100000000000000000000B /* AX210PortSleepTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A21000000000000000000034 /* Build configuration list for PBXNativeTarget "AX210PortSleepTests" */;
+			buildPhases = (
+				A2100000000000000000001E /* Sources */,
+				A2100000000000000000001F /* Frameworks */,
+				A21000000000000000000020 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A21000000000000000000006 /* Core */,
+				A21000000000000000000007 /* Tests */,
+			);
+			name = AX210PortSleepTests;
+			productName = AX210PortSleepTests;
+			productReference = A2100000000000000000000D /* AX210PortSleepTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A21000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+			};
+			buildConfigurationList = A21000000000000000000032 /* Build configuration list for PBXProject "AX210PortSleep" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				es,
+				Base,
+			);
+			mainGroup = A21000000000000000000002;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A21000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A2100000000000000000000A /* AX210PortSleep */,
+				A2100000000000000000000B /* AX210PortSleepTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A21000000000000000000016 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A21000000000000000000020 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A21000000000000000000014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2100000000000000000001E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A2100000000000000000003C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A21000000000000000000008 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 3.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Core/BridgingHeader.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A2100000000000000000003D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A21000000000000000000008 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 3.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = Core/BridgingHeader.h;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A2100000000000000000003E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Turns Bluetooth off before sleep and back on after wake.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "GPL-3.0. Based on BTPortSleep, by jzrodriguez98.";
+				PRODUCT_BUNDLE_IDENTIFIER = local.ax210portsleep.app;
+				PRODUCT_NAME = AX210PortSleep;
+			};
+			name = Debug;
+		};
+		A2100000000000000000003F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Turns Bluetooth off before sleep and back on after wake.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "GPL-3.0. Based on BTPortSleep, by jzrodriguez98.";
+				PRODUCT_BUNDLE_IDENTIFIER = local.ax210portsleep.app;
+				PRODUCT_NAME = AX210PortSleep;
+			};
+			name = Release;
+		};
+		A21000000000000000000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.ax210portsleep.tests;
+				PRODUCT_NAME = AX210PortSleepTests;
+			};
+			name = Debug;
+		};
+		A21000000000000000000041 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.ax210portsleep.tests;
+				PRODUCT_NAME = AX210PortSleepTests;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A21000000000000000000032 /* Build configuration list for PBXProject "AX210PortSleep" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2100000000000000000003C /* Debug */,
+				A2100000000000000000003D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A21000000000000000000033 /* Build configuration list for PBXNativeTarget "AX210PortSleep" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2100000000000000000003E /* Debug */,
+				A2100000000000000000003F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A21000000000000000000034 /* Build configuration list for PBXNativeTarget "AX210PortSleepTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A21000000000000000000040 /* Debug */,
+				A21000000000000000000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A21000000000000000000001 /* Project object */;
+}

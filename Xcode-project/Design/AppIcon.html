@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- App icon: a crescent moon around the USB symbol, a port that sleeps.
+     Render `.icon` at 1024×1024 with a transparent background. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AX210PortSleep icon</title>
+<style>
+  html, body { margin: 0; background: transparent; }
+  .icon { display: block; width: 1024px; height: 1024px; }
+</style>
+</head>
+<body>
+<svg class="icon" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#3f7df6"/>
+      <stop offset="0.45" stop-color="#2148c4"/>
+      <stop offset="1" stop-color="#0d1a5e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.56" cy="0.46" r="0.48">
+      <stop offset="0" stop-color="#6fc0ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6fc0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0.1" y1="0.1" x2="0.75" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#dcebff"/>
+      <stop offset="1" stop-color="#93bdf8"/>
+    </linearGradient>
+    <linearGradient id="usb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9f2ff"/>
+      <stop offset="1" stop-color="#5cc4ff"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.16"/>
+    </linearGradient>
+    <mask id="crescent">
+      <circle cx="478" cy="528" r="292" fill="#fff"/>
+      <circle cx="592" cy="458" r="246" fill="#000"/>
+    </mask>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#050c3a" flood-opacity="0.5"/>
+    </filter>
+    <filter id="shine" x="-60%" y="-30%" width="220%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="#58c4ff" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#night)" filter="url(#drop)"/>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#glow)"/>
+
+  <g fill="#e3f1ff">
+    <circle cx="246" cy="262" r="11" opacity="0.8"/>
+    <circle cx="812" cy="706" r="13" opacity="0.85"/>
+    <circle cx="742" cy="806" r="8" opacity="0.6"/>
+    <circle cx="356" cy="194" r="7" opacity="0.55"/>
+  </g>
+
+  <g filter="url(#lift)">
+    <rect x="150" y="200" width="680" height="660" fill="url(#moon)" mask="url(#crescent)"/>
+  </g>
+
+  <!-- USB symbol -->
+  <g filter="url(#shine)" transform="translate(612 454) rotate(12)">
+    <g fill="none" stroke="url(#usb)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round">
+      <!-- A vertical line has no width for the gradient, so it is a rect below. -->
+      <path d="M0 96 L-76 44 V-22"/>
+      <path d="M0 50 L76 -2 V-62"/>
+    </g>
+    <g fill="url(#usb)">
+      <rect x="-13.5" y="-130" width="27" height="290"/>
+      <path d="M0 -204 L46 -124 H-46 Z" stroke="url(#usb)" stroke-width="14" stroke-linejoin="round"/>
+      <circle cx="0" cy="164" r="38"/>
+      <circle cx="-76" cy="-30" r="29"/>
+      <rect x="50" y="-104" width="52" height="52" rx="7"/>
+    </g>
+  </g>
+
+  <rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="url(#rim)" stroke-width="6"/>
+</svg>
+</body>
+</html>
