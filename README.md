@@ -9,6 +9,10 @@ keyboard or mouse still works. Before sleep it turns off Bluetooth and then the
 ports of its USB hub; after wake it turns the ports back on and then Bluetooth, if
 it was on before.
 
+|  |
+|:----|
+| ![Main window](Images/Window.png) | 
+
 **The order matters.** Cutting the port while Bluetooth is on can hang the card
 until you shut the computer down and unplug it from power for several seconds. If
 Bluetooth can't be turned off, the program doesn't cut anything.
