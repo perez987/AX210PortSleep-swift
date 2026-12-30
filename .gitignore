@@ -2,8 +2,7 @@
 .DS_Store
 ._*
 
-# Build output (install.sh builds in ~/Applications)
-/ax210portsleep
+# Build output
 *.app/
 *.dSYM/
 *.o
@@ -26,6 +25,6 @@ xcuserdata/
 *~
 
 # Xcode
-/build/
+build/
 DerivedData/
 Signing.local.xcconfig
