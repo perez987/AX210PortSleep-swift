@@ -28,7 +28,7 @@ Terminal:
 
 - macOS 15 or later, and Xcode 26 to build the app
 - Bluetooth must be connected through a USB hub that `uhubctl` can control
-- MacPorts and uhubctl: `sudo port install uhubctl` (on macOS 26, libusb 1.0.30 or later)
+- MacPorts and uhubctl: `sudo port install uhubctl` (this also installs `libusb` automatically; macOS 26 needs libusb 1.0.30 or later, so run `sudo port selfupdate && sudo port upgrade libusb` if yours is older)
 - No GPRW patch in OpenCore
 - Bluetooth must already work
 - Kexts, NVRAM and boot-args: see [EFI-for-Bluetooth.md](EFI-for-Bluetooth.md).
