@@ -1,6 +1,6 @@
 # AX210PortSleep
 
-> The app hasn't been tested yet with real sleep cycles. The method it uses has been
+> The method it uses has been
 > tested on a single computer so far (Z390, AX210, macOS 26.7.5). Use at your own risk.
 
 Menu bar app in SwiftUI that stops a hackintosh with an Intel AX210 from waking up
